@@ -57,24 +57,32 @@ projeto-integrador-frontend-genilson/
 ## 💻 Como Executar
 1. Clone este repositório:
    ```bash
-   https://github.com/Genilsonbatista2026/projeto-integrador-frontend-genilson
+     https://github.com/Genilsonbatista2026/projeto-integrador-frontend-genilson
    ```
 2. Acesse a pasta do projeto e abra o arquivo `index.html` em qualquer navegador moderno (ou utilize a extensão **Live Server** no VS Code).
 
 ## 🗺️ Mapa dos Requisitos
 
-| Requisito | Arquivo | Localização / Implementação |
-| :--- | :--- | :--- |
-| Estrutura semântica (`header`, `nav`, `main`, `section`, `footer`) | `index.html` | Estrutura principal da página |
-| Formulário com validações (`required`, `for`/`id`, `fieldset`) | `index.html` | Seção `#agendar` (`.formulario-agendamento`) |
-| Mídia (`<video>`) e Gráficos (`<svg>` e `<canvas>`) | `index.html` e `js/script.js` | Logo SVG no `<header>`, vídeo tour e `#grafico-atendimentos` |
-| Reset CSS e Variáveis `:root` | `css/reset.css` e `css/style.css` | Linhas 1 a 15 (`box-sizing` e `:root`) |
-| Navbar Flexbox com `.ativo`, dropdown `:hover` e `sticky` | `css/style.css` | Seletor `#cabecalho-principal`, `.menu-lista` e `.submenu` |
-| Grid Layout, `:first-child` e hover com `transform` | `css/style.css` | Classes `.grade-servicos`, `.card` e `.galeria-grid` |
-| Lógica (`if/else`, `switch`, `for...of`, `while`) e planejamento | `js/logica.js` | Comentário inicial e Bloco A |
-| Funções puras, escopo local e `map` / `filter` / `reduce` | `js/logica.js` | Bloco B (`calcularValorPromocional`, `classificarDuracao`) |
-| Manipulação segura do DOM (`createElement` / `textContent`) | `js/script.js` | Funções `criarCardServicoDOM` e `criarLinhaAgendaSemanal` |
-| Eventos, delegação, busca (`input`), filtro (`change`) e `aria-live` | `js/script.js` | Funções `lidarCliqueAgendaSemanal`, `iniciarFiltrosAgendaSemanal` e `atualizarResumoSemanal` |
+| Eixo | Requisito (Seção 2) | Arquivo | Localização / Implementação |
+| :--- | :--- | :--- | :--- |
+| **2.1 Repositório** | Repositório público e pastas padronizadas | Raiz do projeto | Repositório `projeto-integrador-frontend-genilson`; pastas `css/`, `js/`, `assets/images/` em minúsculas e sem espaços. |
+| **2.1 Repositório** | Caminhos relativos e Git (Commits / PRs) | Todo o projeto | Caminhos relativos (ex: `assets/images/image10.jpeg`) sem erro 404; histórico com Conventional Commits (`feat:`, `fix:`, `docs:`) via branches e PRs na `main`. |
+| **2.2 HTML** | Estrutura HTML5 e Semântica | `index.html` | `<!DOCTYPE html>`, `lang="pt-BR"`, `<meta viewport>`, `<header id="cabecalho-principal">`, `<nav>`, `<main>` único, `<section>` (`#sobre`, `#agenda`, etc.) e `<footer>`. |
+| **2.2 HTML** | Conteúdo básico (Título, Lista, Tabela, Links) | `index.html` | `<h1>` principal, listas `<ul>` de serviços (`.grade-servicos`), tabela `.tabela-agenda` (`#tbody-agenda-semanal`), imagem com `alt` descritivo e link externo com `target="_blank"` e `rel="noopener noreferrer"`. |
+| **2.2 HTML** | Formulário validado e acessível | `index.html` | Formulário `.formulario-agendamento` (`#agendar`): `<fieldset>`, `<legend>`, `<label for="...">`, `required`, `pattern`/`min`/`max` e `<button type="submit">`. |
+| **2.2 HTML** | Mídia (`<video>`) | `index.html` | Elemento `<video>` com 2+ `<source>`, atributo `poster`, `<track>` e comentário justificando o `preload`. |
+| **2.2 HTML** | Elementos Gráficos (`<svg>` e `<canvas>`) | `index.html` / `js/script.js` | Logotipo vetorial em `<svg>` responsivo com `aria-labelledby` no `<header>` e gráfico de meta mensal no `<canvas id="grafico-atendimentos">` (Parte 1 do `script.js`). |
+| **2.3 CSS** | Reset e Variáveis CSS | `css/reset.css` / `css/style.css` | `box-sizing: border-box` global no reset; 5+ variáveis de cores, fontes e espaçamentos declaradas em `:root`. |
+| **2.3 CSS** | Seletores, Box Model e Estados de Link | `css/style.css` | Classes reutilizáveis (`.secao`, `.card`, `.badge`, `.btn-acao`), IDs (`#cabecalho-principal`, `#servicos`), combinadores, `padding`/`border`/`margin` explícitos e estados `:link`, `:visited`, `:hover`, `:active` na ordem. |
+| **2.3 CSS** | Tipografia (`rem`), Tabelas e Listas | `css/style.css` | Fontes em `rem` (com comentário justificativo); estilização de `.tabela-agenda` (`border-collapse`) e listas de serviços. |
+| **2.3 CSS** | Navegação Flexbox e Sticky | `css/style.css` | Classe `.navbar` com `display: flex`, `position: sticky`, estado `.ativo`, dropdown (`.item-dropdown` / `.submenu`) via `:hover` e `.btn-hamburguer`. |
+| **2.3 CSS** | Galeria em Grid e Responsividade | `css/style.css` | Seção `.grade-servicos` e galeria em CSS Grid, pseudo-classe estrutural, `transform` no `:hover` e `@media` queries para mobile. |
+| **2.4 JavaScript** | Lógica e Estruturas de Controle | `js/logica.js` | Arrays de objetos (`servicosComDesconto`, `agendamentosSemana`), `if/else if/else`, `switch`, `for...of`, `while` e comentário de planejamento no topo. |
+| **2.4 JavaScript** | Funções, Escopo e Coerção de Tipos | `js/logica.js` / `js/script.js` | Funções `classificarDuracao()`, `obterDiaDaSemana()`, `extrairValorDoServico()` e `calcularResumoSemanal()`; uso de `const`/`let`, escopo local e `Number()`. |
+| **2.4 JavaScript** | Manipulação de Arrays e DOM | `js/script.js` | Uso de `.filter()` e `.reduce()` em `calcularResumoSemanal()` e `desenharAgendaSemanal()`; criação segura com `document.createElement()` e `.textContent` em `criarCardServicoDOM()` e `criarLinhaAgendaSemanal()`. |
+| **2.4 JavaScript** | Eventos, Filtros e Acessibilidade (`ARIA`) | `js/script.js` | Botões com `aria-pressed` (`btnReservar`) e `aria-expanded` (`#btn-adicionar-linha`), delegação de eventos em `#tbody-agenda-semanal`, filtros `#filtro-dia` (`change`) / `#busca-servico` (`input`) e resumo dinâmico em `#resumo-agenda` (`aria-live="polite"`). |
+| **2.4 JavaScript** | Carregamento e Segurança | `index.html` / `js/script.js` | Scripts `logica.js` e `script.js` importados ao final do `<body>` com `defer`, sem uso de `innerHTML` com dados do usuário e console sem erros. |
+
 
 ## 👤 Autor
 * **Nome:** Genilson Batista
