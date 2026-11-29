@@ -63,18 +63,13 @@ projeto-integrador-frontend-genilson/
 
 ## 🗺️ Mapa dos Requisitos
 
-| Requisito | Arquivo | Localização / Implementação |
+| Eixo / Subitem (Seção 2) | Arquivo | Localização / Implementação |
 | :--- | :--- | :--- |
-| Estrutura semântica (`header`, `nav`, `main`, `section`, `footer`) | `index.html` | Estrutura principal da página |
-| Formulário com validações (`required`, `for`/`id`, `fieldset`) | `index.html` | Seção `#agendar` (`.formulario-agendamento`) |
-| Mídia (`<video>`) e Gráficos (`<svg>` e `<canvas>`) | `index.html` e `js/script.js` | Logo SVG no `<header>`, vídeo tour e `#grafico-atendimentos` |
-| Reset CSS e Variáveis `:root` | `css/reset.css` e `css/style.css` | Linhas 1 a 15 (`box-sizing` e `:root`) |
-| Navbar Flexbox com `.ativo`, dropdown `:hover` e `sticky` | `css/style.css` | Seletor `#cabecalho-principal`, `.menu-lista` e `.submenu` |
-| Grid Layout, `:first-child` e hover com `transform` | `css/style.css` | Classes `.grade-servicos`, `.card` e `.galeria-grid` |
-| Lógica (`if/else`, `switch`, `for...of`, `while`) e planejamento | `js/logica.js` | Comentário inicial e Bloco A |
-| Funções puras, escopo local e `map` / `filter` / `reduce` | `js/logica.js` | Bloco B (`calcularValorPromocional`, `classificarDuracao`) |
-| Manipulação segura do DOM (`createElement` / `textContent`) | `js/script.js` | Funções `criarCardServicoDOM` e `criarLinhaAgendaSemanal` |
-| Eventos, delegação, busca (`input`), filtro (`change`) e `aria-live` | `js/script.js` | Funções `lidarCliqueAgendaSemanal`, `iniciarFiltrosAgendaSemanal` e `atualizarResumoSemanal` |
+| **2.1 - Estrutura e Repositório** | Raiz do projeto / GitHub | Repositório público `projeto-integrador-frontend-[seunome]`, pastas minúsculas/sem espaços, caminhos relativos sem 404, Conventional Commits e `README.md`. |
+| **2.2 - HTML Semântico e Mídia** | `index.html` | Estrutura HTML5 válida, tags semânticas (`header`, `nav`, `main`, `section`, `footer`), formulário validado, `<video>` com fontes múltiplas, logo em `<svg>` e gráfico `<canvas>`. |
+| **2.3 - Estilização e CSS** | `css/reset.css` / `css/style.css` | Reset CSS, variáveis no `:root`, classes reutilizáveis, IDs, box model, 4 estados de link, tabelas/listas estilizadas, unidades `rem`, navegação com Flexbox/Sticky, Grid e responsividade mobile. |
+| **2.4 - Lógica e JavaScript** | `js/logica.js` / `js/script.js` | Estruturas de controle, arrays, manipulação com `map`/`filter`/`reduce`, criação segura de DOM, eventos com acessibilidade (`ARIA`), scripts com `defer` e console sem erros. |
+
 
 ## 👤 Autor
 * **Nome:** Genilson Batista
