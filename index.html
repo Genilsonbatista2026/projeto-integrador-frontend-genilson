@@ -149,7 +149,7 @@
         <input type="text" id="novo-horario" placeholder="Horário (ex: 16:00)" required>
         <select id="novo-servico" aria-label="Serviço desejado">
   <option value="">Selecione o serviço...</option>
-  <option value="Esmaltação Tradicional" data-preco="15">smaltação Tradicional - R$15,00</option>
+  <option value="Esmaltação Tradicional" data-preco="15">Esmaltação Tradicional - R$15,00</option>
   <option value="Esmaltação em Gel" data-preco="70">Esmaltação em Gel - R$ 70,00</option>
   <option value="Banho de Gel" data-preco="110">Banho de Gel - R$ 110,00</option>
   <option value="Manutenção em Gel" data-preco="110">Manutenção em Gel - R$ 110,00</option>
@@ -163,7 +163,7 @@
         <input type="date" id="novo-data" placeholder="Data (00/00/0000)" required>
         <button type="button" id="btn-salvar-horario" class="btn-acao">Salvar Horário</button>
 
-      <!-- (d) Resumo dinâmico com aria-live -->
+            <!-- (d) Resumo dinâmico com aria-live -->
       <p id="resumo-agenda" aria-live="polite">Carregando horários...</p>
 
       <!-- Tabela Responsiva -->
@@ -188,57 +188,52 @@
       </div>
     </section>
 
-    
     <section id="galeria" class="secao">
       <h2>Galeria de Inspirações</h2>
       <p>Confira alguns dos trabalhos realizados no Espaço Bella Nails.</p>
 
       <div class="galeria-grid">
         <figure class="foto-item">
-          <img src="assets/images/image2.jpeg" alt="manicure tradicional">
+          <img src="assets/images/image2.jpeg" alt="Unhas decoradas com manicure tradicional clássica">
           <figcaption>Manicure Tradicional</figcaption>
         </figure>
 
         <figure class="foto-item">
-          <img src="assets/images/image3.jpeg" alt="banho em gel">
+          <img src="assets/images/image3.jpeg" alt="Unhas naturais fortalecidas com banho em gel">
           <figcaption>Banho em Gel</figcaption>
         </figure>
 
         <figure class="foto-item">
-          <img src="assets/images/image4.jpeg" alt="esmaltação em gel">
+          <img src="assets/images/image4.jpeg" alt="Unhas finalizadas com esmaltação em gel brilhante">
           <figcaption>Esmaltação em Gel</figcaption>
         </figure>
 
         <figure class="foto-item">
-          <img src="assets/images/image5.jpeg" alt="unha em gel">
+          <img src="assets/images/image5.jpeg" alt="Alongamento de unhas em gel com acabamento natural">
           <figcaption>Unha em Gel</figcaption>
         </figure>
 
         <figure class="foto-item">
-          <img src="assets/images/image20.jpeg" alt="spa dos pés">
+          <img src="assets/images/image20.jpeg" alt="Tratamento relaxante de spa dos pés com hidratação">
           <figcaption>Spa dos Pés</figcaption>
         </figure>
 
         <figure class="foto-item">
-          <img src="assets/images/image21.jpeg" alt="pedicure">
+          <img src="assets/images/image21.jpeg" alt="Cutilagem e esmaltação impecável de pedicure">
           <figcaption>Pedicure</figcaption>
         </figure>
       </div>
     </section>
-    
-
-    <!-- Seção 3: Mídia e Gráfico Canvas -->
-    <section id="midia-dados" class="secao">
 
     <!-- Seção 3: Mídia e Gráfico Canvas (Aulas 04 e 05) -->
     <section id="midia-dados" class="secao">
       <h2>Tour pelo Estúdio e Indicadores</h2>
 
-      <!-- Vídeo com fallback de formatos e preload="metadata" (Aula 04) -->
+      <!-- Justificativa preload="metadata": carrega apenas duração e dimensões do vídeo, economizando banda até o usuário clicar em reproduzir. -->
       <video controls width="100%" poster="assets/images/image10.jpeg" preload="metadata">
         <source src="assets/images/videowebm.webm" type="video/webm">
         <source src="assets/images/videomp4.mp4" type="video/mp4">
-    
+        Seu navegador não suporta a reprodução de vídeo HTML5.
       </video>
 
       <!-- Gráfico Canvas 2D com fallback textual real (Aula 05) -->
@@ -249,12 +244,6 @@
         </canvas>
       </div>
     </section>
-
-      <section id="painel-agendamentos" class="secao">
-        <h2>Agendamentos da semana</h2>
-        <p id="resumo-faturamento"></p>
-        <div id="lista-agendamentos"></div>
-      </section>
 
     <!-- Seção 4: Formulário de Agendamento Semântico e Acessível (Aula 03) -->
     <section id="agendar" class="secao">
@@ -283,25 +272,24 @@
             <input type="date" id="data-agendamento" name="data" required min="2026-11-14">
           </div>
 
-        <div class="campo">
-        <label for="hora-agendamento">Horário Desejado:</label>
-         <input type="time" id="hora-agendamento" name="hora" required min="09:00" max="18:00">
-        </div>
-
+          <div class="campo">
+            <label for="hora-agendamento">Horário Desejado:</label>
+            <input type="time" id="hora-agendamento" name="hora" required min="09:00" max="18:00">
+          </div>
 
           <div class="campo">
             <label for="servico-escolhido">Serviço:</label>
             <select id="servico-escolhido" name="servico" required>
               <option value="">Selecione uma opção</option>
-              <option value="alongamento-gel">Alongamento em Gel</option>
-              <option value="blindagem-esmaltacao">Blindagem e Esmaltação</option>
-              <option value="spa-pes">Spa dos Pés</option>
-              <option value="banho-gel">Banho de Gel</option>
-              <option value="manutencao-gel">Manutenção em Gel</option>
-              <option value="alongamento-tips">Alongamento de Tips</option>
-              <option value="manicure-pedicure">Combo Manicure e Pedicure</option>
-              <option value="combo-banho-pedicure">Combo Banho de Gel + Pedicure</option>
-              <option value="combo-tips-pedicure">Combo Alongamento de Tips + Pedicure</option>
+              <option value="alongamento-gel">Alongamento em Gel - R$ 130,00</option>
+              <option value="blindagem-esmaltacao">Blindagem e Esmaltação - R$ 55,00</option>
+              <option value="spa-pes">Spa dos Pés - R$ 80,00</option>
+              <option value="banho-gel">Banho de Gel - R$ 110,00</option>
+              <option value="manutencao-gel">Manutenção em Gel - R$ 110,00</option>
+              <option value="alongamento-tips">Alongamento de Tips - R$ 140,00</option>
+              <option value="manicure-pedicure">Combo Manicure e Pedicure - R$ 60,00</option>
+              <option value="combo-banho-pedicure">Combo Banho de Gel + Pedicure - R$ 140,00</option>
+              <option value="combo-tips-pedicure">Combo Alongamento de Tips + Pedicure - R$ 170,00</option>
             </select>
           </div>
 
@@ -314,9 +302,8 @@
     <section id="resultado" class="secao">
       <h2>Resumo dos Serviços Analisados (JS + DOM)</h2>
     </section>
-  </main>
 
-        <!-- Seção de Contato -->
+    <!-- Seção 6: Contato e Localização -->
     <section id="contato" class="secao">
       <h2>Entre em Contato</h2>
       <p>Fale diretamente conosco para tirar dúvidas ou acompanhar nossas novidades.</p>
@@ -343,35 +330,29 @@
           <p>Bancários Sergio Guerra, 150 - Bancários, João Pessoa - PB</p>
           <p>Terça a Sábado: 09h às 18h</p>
         </div>
-   
+      </div>
 
       <!-- Mapa Interativo do Estúdio -->
       <div class="mapa-container">
         <h3>Como Chegar</h3>
-        <iframe 
-  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3958.788670553226!2d-34.840837699999994!3d-7.1504170999999985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7acc340558f009f%3A0x47ef6c61febbb31e!2sMickaelly%20Cartaxo%20-%20Studio%20de%20Beleza!5e0!3m2!1spt-BR!2sbr!4v1794785575997!5m2!1spt-BR!2sbr" 
-  width="100%" 
-  height="300" 
-  allowfullscreen="" 
-  loading="lazy" 
-  referrerpolicy="strict-origin-when-cross-origin"
-  title="Mapa de localização do Espaço Bella Nails">
-</iframe>
-
-      </div>
-    </section>
-
-
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3958.788670553226!2d-34.840837699999994!3d-7.1504170999999985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7acc340558f009f%3A0x47ef6c61febbb31e!2sMickaelly%20Cartaxo%20-%20Studio%20de%20Beleza!5e0!3m2!1spt-BR!2sbr!4v1794785575997!5m2!1spt-BR!2sbr"
+          width="100%"
+          height="300"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+          title="Mapa de localização do Espaço Bella Nails">
+        </iframe>
       </div>
     </section>
   </main>
-
 
   <footer>
     <p>&copy; 2026 Espaço Bella Nails - Todos os direitos reservados.</p>
   </footer>
 
-  <!--(Aulas 09 e 11) -->
+  <!-- Scripts carregados com defer (Aulas 09 a 12) -->
   <script src="js/logica.js" defer></script>
   <script src="js/script.js" defer></script>
 </body>

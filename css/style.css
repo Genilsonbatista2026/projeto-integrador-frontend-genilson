@@ -48,6 +48,11 @@ body {
   font-size: 1.5rem;
   color: var(--cor-primaria);
 }
+.logo-area svg {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+}
 
 /* Combinador filho direto (>) escolhido para estilizar apenas os itens principais da navbar sem afetar o submenu (Aula 06) */
 .menu-lista {
@@ -470,4 +475,85 @@ button[data-acao="alternar-reserva"]:hover {
 button[data-acao="alternar-reserva"][aria-pressed="true"] {
   background-color: var(--cor-primaria);
   color: var(--cor-branco);
+}
+/* =========================================================================
+   RESPONSIVIDADE PARA DISPOSITIVOS MÓVEIS (Aula 07 e 08)
+   ========================================================================= */
+
+  /* Ajusta o cabeçalho e exibe o botão hambúrguer no mobile */
+  /* =========================================================================
+   RESPONSIVIDADE PARA DISPOSITIVOS MÓVEIS (Aula 07 e 08)
+   ========================================================================= */
+@media (max-width: 768px) {
+  #cabecalho-principal {
+    flex-wrap: wrap;
+    padding: 0.75rem 1rem;
+  }
+
+  .logo-area h1 {
+    font-size: 1.2rem;
+  }
+
+  .btn-hamburguer {
+    display: block;
+    padding: 0.35rem 0.75rem;
+    border-radius: var(--raio-borda);
+  }
+
+  #cabecalho-principal nav {
+    width: 100%;
+  }
+
+  .menu-lista {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 0.75rem;
+    margin-top: 1rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--cor-secundaria);
+  }
+
+  .menu-lista.aberto {
+    display: flex;
+  }
+
+  .submenu {
+    position: static;
+    box-shadow: none;
+    margin-top: 0.5rem;
+    width: 100%;
+  }
+
+  .secao {
+    margin: 1rem auto;
+    padding: 1rem;
+  }
+
+  .secao h2 {
+    font-size: 1.4rem;
+  }
+
+  .controles-tabela,
+  .filtros-tabela,
+  .botoes-tabela,
+  .form-inline-agenda {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .filtros-tabela select,
+  .filtros-tabela input[type="search"],
+  .btn-acao,
+  .form-inline-agenda select,
+  .form-inline-agenda input,
+  .botao {
+    width: 100%;
+  }
+
+  canvas {
+    max-width: 100%;
+    height: auto;
+  }
 }
