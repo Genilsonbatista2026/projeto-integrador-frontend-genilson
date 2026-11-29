@@ -106,7 +106,7 @@
       </figure>
     </section>
 
-    <!-- Seção 2: Tabela de Agendamento (Aulas 02, 06 e 12) -->
+     <!-- Seção 2: Tabela de Agendamento (Aulas 02, 06 e 12) -->
     <section id="agenda" class="secao">
       <h2>Tabela de Agendamento Semanal</h2>
       <p>Consulte os horários disponíveis e valores base antes de preencher sua solicitação.</p>
@@ -135,35 +135,39 @@
       </div>
 
       <!-- Painel expansível para criar itens dinamicamente (Passos 5, 8 e 10) -->
-       <div id="painel-novo-horario" hidden>
-       <div class="form-inline-agenda">
-        <select id="novo-dia" name="novo-dia" aria-label="Dia da semana">
-          <option value="Terça-feira">Terça-feira</option>
-          <option value="Quarta-feira">Quarta-feira</option>
-          <option value="Quinta-feira">Quinta-feira</option>
-          <option value="Sexta-feira">Sexta-feira</option>
-          <option value="Sábado">Sábado</option>
-        </select>
+      <div id="painel-novo-horario" hidden>
+        <div class="form-inline-agenda">
+          <select id="novo-dia" name="novo-dia" aria-label="Dia da semana">
+            <option value="Terça-feira">Terça-feira</option>
+            <option value="Quarta-feira">Quarta-feira</option>
+            <option value="Quinta-feira">Quinta-feira</option>
+            <option value="Sexta-feira">Sexta-feira</option>
+            <option value="Sábado">Sábado</option>
+          </select>
 
-        <input type="text" id="novo-cliente" placeholder="Cliente (ex: Genison Batista)" required>
-        <input type="text" id="novo-horario" placeholder="Horário (ex: 16:00)" required>
-        <select id="novo-servico" aria-label="Serviço desejado">
-  <option value="">Selecione o serviço...</option>
-  <option value="Esmaltação Tradicional" data-preco="15">Esmaltação Tradicional - R$15,00</option>
-  <option value="Esmaltação em Gel" data-preco="70">Esmaltação em Gel - R$ 70,00</option>
-  <option value="Banho de Gel" data-preco="110">Banho de Gel - R$ 110,00</option>
-  <option value="Manutenção em Gel" data-preco="110">Manutenção em Gel - R$ 110,00</option>
-  <option value="Alongamento na Tip" data-preco="140">Alongamento na Tip - R$ 140,00</option>
-  <option value="Spa dos Pés Completo" data-preco="80">Spa dos Pés Completo - R$ 80,00</option>
-  <option value="Combo Alongamento de tips + pedicure" data-preco="170">Combo Alongamento de tips + pedicure - R$ 170,00</option>
-  <option value="combo Banho de Gel + pedicure" data-preco="140">Combo Banho de Gel + pedicure - R$ 140,00</option>
-  <option value="combo Manicure + pedicure" data-preco="60">Combo Manicure + pedicure - R$ 60,00</option>
-</select>
-        <input type="number" id="novo-valor" placeholder="Valor (ex: 50.00)" step="0.01" min="0" required>
-        <input type="date" id="novo-data" placeholder="Data (00/00/0000)" required>
-        <button type="button" id="btn-salvar-horario" class="btn-acao">Salvar Horário</button>
+          <input type="text" id="novo-cliente" placeholder="Cliente (ex: Genison Batista)" required>
+          <input type="text" id="novo-horario" placeholder="Horário (ex: 16:00)" required>
+          
+          <select id="novo-servico" aria-label="Serviço desejado">
+            <option value="">Selecione o serviço...</option>
+            <option value="Esmaltação Tradicional" data-preco="15">Esmaltação Tradicional - R$15,00</option>
+            <option value="Esmaltação em Gel" data-preco="70">Esmaltação em Gel - R$ 70,00</option>
+            <option value="Banho de Gel" data-preco="110">Banho de Gel - R$ 110,00</option>
+            <option value="Manutenção em Gel" data-preco="110">Manutenção em Gel - R$ 110,00</option>
+            <option value="Alongamento na Tip" data-preco="140">Alongamento na Tip - R$ 140,00</option>
+            <option value="Spa dos Pés Completo" data-preco="80">Spa dos Pés Completo - R$ 80,00</option>
+            <option value="Combo Alongamento de tips + pedicure" data-preco="170">Combo Alongamento de tips + pedicure - R$ 170,00</option>
+            <option value="combo Banho de Gel + pedicure" data-preco="140">Combo Banho de Gel + pedicure - R$ 140,00</option>
+            <option value="combo Manicure + pedicure" data-preco="60">Combo Manicure + pedicure - R$ 60,00</option>
+          </select>
 
-            <!-- (d) Resumo dinâmico com aria-live -->
+          <input type="number" id="novo-valor" placeholder="Valor (ex: 50.00)" step="0.01" min="0" required>
+          <input type="date" id="novo-data" placeholder="Data (00/00/0000)" required>
+          <button type="button" id="btn-salvar-horario" class="btn-acao">Salvar Horário</button>
+        </div>
+      </div>
+
+      <!-- (d) Resumo dinâmico com aria-live -->
       <p id="resumo-agenda" aria-live="polite">Carregando horários...</p>
 
       <!-- Tabela Responsiva -->
@@ -182,11 +186,13 @@
               <th>Ações</th>
             </tr>
           </thead>
-          <!-- (b) Contêiner onde o JS desenha as linhas e aplica delegação -->
-          <tbody id="tbody-agenda-semanal"></tbody>
+          <tbody id="tbody-agenda-semanal">
+            <!-- Linhas preenchidas dinamicamente via JavaScript -->
+          </tbody>
         </table>
       </div>
     </section>
+   
 
     <section id="galeria" class="secao">
       <h2>Galeria de Inspirações</h2>

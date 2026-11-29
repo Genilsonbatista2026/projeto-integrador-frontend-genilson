@@ -57,18 +57,31 @@ projeto-integrador-frontend-genilson/
 ## 💻 Como Executar
 1. Clone este repositório:
    ```bash
-     git clone https://github.com/Genilsonbatista2026/projeto-integrador-frontend-genilson
+     https://github.com/Genilsonbatista2026/projeto-integrador-frontend-genilson
    ```
 2. Acesse a pasta do projeto e abra o arquivo `index.html` em qualquer navegador moderno (ou utilize a extensão **Live Server** no VS Code).
 
 ## 🗺️ Mapa dos Requisitos
 
-| Eixo / Subitem (Seção 2) | Arquivo | Localização / Implementação |
-| :--- | :--- | :--- |
-| **2.1 - Estrutura e Repositório** | Raiz do projeto / GitHub | Repositório público `projeto-integrador-frontend-[seunome]`, pastas minúsculas/sem espaços, caminhos relativos sem 404, Conventional Commits e `README.md`. |
-| **2.2 - HTML Semântico e Mídia** | `index.html` | Estrutura HTML5 válida, tags semânticas (`header`, `nav`, `main`, `section`, `footer`), formulário validado, `<video>` com fontes múltiplas, logo em `<svg>` e gráfico `<canvas>`. |
-| **2.3 - Estilização e CSS** | `css/reset.css` / `css/style.css` | Reset CSS, variáveis no `:root`, classes reutilizáveis, IDs, box model, 4 estados de link, tabelas/listas estilizadas, unidades `rem`, navegação com Flexbox/Sticky, Grid e responsividade mobile. |
-| **2.4 - Lógica e JavaScript** | `js/logica.js` / `js/script.js` | Estruturas de controle, arrays, manipulação com `map`/`filter`/`reduce`, criação segura de DOM, eventos com acessibilidade (`ARIA`), scripts com `defer` e console sem erros. |
+| Eixo | Requisito (Seção 2) | Arquivo | Localização / Implementação |
+| :--- | :--- | :--- | :--- |
+| **2.1 Repositório** | Repositório público e pastas padronizadas | Raiz do projeto | Repositório `projeto-integrador-frontend-genilson`; pastas `css/`, `js/`, `assets/images/` em minúsculas e sem espaços. |
+| **2.1 Repositório** | Caminhos relativos e Git (Commits / PRs) | Todo o projeto | Caminhos relativos (ex: `assets/images/image10.jpeg`) sem erro 404; histórico com Conventional Commits (`feat:`, `fix:`, `docs:`) via branches e PRs na `main`. |
+| **2.2 HTML** | Estrutura HTML5 e Semântica | `index.html` | `<!DOCTYPE html>`, `lang="pt-BR"`, `<meta viewport>`, `<header id="cabecalho-principal">`, `<nav>`, `<main>` único, `<section>` (`#sobre`, `#agenda`, etc.) e `<footer>`. |
+| **2.2 HTML** | Conteúdo básico (Título, Lista, Tabela, Links) | `index.html` | `<h1>` principal, listas `<ul>` de serviços (`.grade-servicos`), tabela `.tabela-agenda` (`#tbody-agenda-semanal`), imagem com `alt` descritivo e link externo com `target="_blank"` e `rel="noopener noreferrer"`. |
+| **2.2 HTML** | Formulário validado e acessível | `index.html` | Formulário `.formulario-agendamento` (`#agendar`): `<fieldset>`, `<legend>`, `<label for="...">`, `required`, `pattern`/`min`/`max` e `<button type="submit">`. |
+| **2.2 HTML** | Mídia (`<video>`) | `index.html` | Elemento `<video>` com 2+ `<source>`, atributo `poster`, `<track>` e comentário justificando o `preload`. |
+| **2.2 HTML** | Elementos Gráficos (`<svg>` e `<canvas>`) | `index.html` / `js/script.js` | Logotipo vetorial em `<svg>` responsivo com `aria-labelledby` no `<header>` e gráfico de meta mensal no `<canvas id="grafico-atendimentos">` (Parte 1 do `script.js`). |
+| **2.3 CSS** | Reset e Variáveis CSS | `css/reset.css` / `css/style.css` | `box-sizing: border-box` global no reset; 5+ variáveis de cores, fontes e espaçamentos declaradas em `:root`. |
+| **2.3 CSS** | Seletores, Box Model e Estados de Link | `css/style.css` | Classes reutilizáveis (`.secao`, `.card`, `.badge`, `.btn-acao`), IDs (`#cabecalho-principal`, `#servicos`), combinadores, `padding`/`border`/`margin` explícitos e estados `:link`, `:visited`, `:hover`, `:active` na ordem. |
+| **2.3 CSS** | Tipografia (`rem`), Tabelas e Listas | `css/style.css` | Fontes em `rem` (com comentário justificativo); estilização de `.tabela-agenda` (`border-collapse`) e listas de serviços. |
+| **2.3 CSS** | Navegação Flexbox e Sticky | `css/style.css` | Classe `.navbar` com `display: flex`, `position: sticky`, estado `.ativo`, dropdown (`.item-dropdown` / `.submenu`) via `:hover` e `.btn-hamburguer`. |
+| **2.3 CSS** | Galeria em Grid e Responsividade | `css/style.css` | Seção `.grade-servicos` e galeria em CSS Grid, pseudo-classe estrutural, `transform` no `:hover` e `@media` queries para mobile. |
+| **2.4 JavaScript** | Lógica e Estruturas de Controle | `js/logica.js` | Arrays de objetos (`servicosComDesconto`, `agendamentosSemana`), `if/else if/else`, `switch`, `for...of`, `while` e comentário de planejamento no topo. |
+| **2.4 JavaScript** | Funções, Escopo e Coerção de Tipos | `js/logica.js` / `js/script.js` | Funções `classificarDuracao()`, `obterDiaDaSemana()`, `extrairValorDoServico()` e `calcularResumoSemanal()`; uso de `const`/`let`, escopo local e `Number()`. |
+| **2.4 JavaScript** | Manipulação de Arrays e DOM | `js/script.js` | Uso de `.filter()` e `.reduce()` em `calcularResumoSemanal()` e `desenharAgendaSemanal()`; criação segura com `document.createElement()` e `.textContent` em `criarCardServicoDOM()` e `criarLinhaAgendaSemanal()`. |
+| **2.4 JavaScript** | Eventos, Filtros e Acessibilidade (`ARIA`) | `js/script.js` | Botões com `aria-pressed` (`btnReservar`) e `aria-expanded` (`#btn-adicionar-linha`), delegação de eventos em `#tbody-agenda-semanal`, filtros `#filtro-dia` (`change`) / `#busca-servico` (`input`) e resumo dinâmico em `#resumo-agenda` (`aria-live="polite"`). |
+| **2.4 JavaScript** | Carregamento e Segurança | `index.html` / `js/script.js` | Scripts `logica.js` e `script.js` importados ao final do `<body>` com `defer`, sem uso de `innerHTML` com dados do usuário e console sem erros. |
 
 
 ## 👤 Autor
