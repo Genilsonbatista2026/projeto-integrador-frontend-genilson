@@ -57,7 +57,7 @@ projeto-integrador-frontend-genilson/
 ## 💻 Como Executar
 1. Clone este repositório:
    ```bash
-     git clone https://github.com/Genilsonbatista2026/projeto-integrador-frontend-genilson
+   https://github.com/Genilsonbatista2026/projeto-integrador-frontend-genilson
    ```
 2. Acesse a pasta do projeto e abra o arquivo `index.html` em qualquer navegador moderno (ou utilize a extensão **Live Server** no VS Code).
 
